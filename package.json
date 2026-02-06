@@ -1,0 +1,13 @@
+{
+  "name": "convert-resize-images",
+  "version": "1.0.0",
+  "description": "Free online image converter and resizer. Convert between PNG, JPG, WebP, GIF and resize images in your browser.",
+  "homepage": "https://convert-resize-images.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jsvvsolsllc/convert-resize-images"
+  },
+  "keywords": ["image-converter","image-resizer","resize-images","convert-images","free-image-tools"],
+  "author": "JSVV SOLS LLC",
+  "license": "MIT"
+}
